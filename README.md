@@ -1,2 +1,10 @@
 # DSA-Patterns-Collection
-“Daily DSA patterns and solutions in Python for practice and interview prep.”  “A collection of daily Data Structures &amp; Algorithms coding patterns with explanations.”  “Solving one DSA pattern every day – Python implementations included.”
+# My DSA Learning Journey
+
+Hi! 👋  
+This repository is where I **practice Data Structures & Algorithms daily** as I learn and improve my coding skills.  
+
+Every day, I try to solve a **new pattern or problem** to build my understanding step by step.  
+
+Happy coding! 💻
+
